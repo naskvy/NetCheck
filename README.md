@@ -13,17 +13,7 @@ Features
 
 Project Structure
 
-NetCheck/
-├── src/
-│   ├── __init__.py
-│   └── network.py
-├── tests/
-│   └── test_network.py
-├── reports/
-├── main.py
-├── requirements.txt
-├── README.md
-└── .gitignore
+You can take a look in tree
 
 Installation
 
@@ -88,10 +78,6 @@ Technologies
 * JSON
 * Pytest
 * Git
-
-Project Goals
-
-This project was created as a practical learning project focused on Python networking, Linux administration, automated testing, and DevOps fundamentals.
 
 ⸻
 
