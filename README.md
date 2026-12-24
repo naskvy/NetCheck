@@ -1,4 +1,3 @@
-NetCheck
 NetCheck is a Python-based network diagnostics tool designed to check network connectivity and identify common connection issues.
 
 Features
